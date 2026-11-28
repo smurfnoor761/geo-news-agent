@@ -1,0 +1,44 @@
+name: Geopolitics news digest
+
+on:
+  schedule:
+    # প্রতি ৫ মিনিট (GitHub-এর সবচেয়ে কম সময়; ভিড়ের সময় কিছুটা দেরি হতে পারে)
+    - cron: "*/5 * * * *"
+  workflow_dispatch: {}   # Actions ট্যাব থেকে হাতে চালানোর বাটন
+
+permissions:
+  contents: write
+
+concurrency:
+  group: news-digest
+  cancel-in-progress: false
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch news and send to Telegram
+        run: python news_agent.py
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+
+      - name: Remember sent news
+        run: |
+          git config user.name "news-bot"
+          git config user.email "news-bot@users.noreply.github.com"
+          git add seen.json || true
+          if ! git diff --cached --quiet; then
+            git commit -m "update seen list"
+            git pull --rebase -X theirs || true
+            git push || true
+          fi
