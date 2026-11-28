@@ -1,28 +1,37 @@
 # খবরের সূত্রের তালিকা। প্রতি লাইনে:  নাম | RSS লিংক
 # নতুন সূত্র যোগ করতে একটা লাইন যোগ করুন; বাদ দিতে লাইনের শুরুতে # দিন।
-# মধ্যপ্রাচ্য, আমেরিকা আর দক্ষিণ এশিয়াকে বেশি গুরুত্ব দিয়ে সাজানো।
+# ব্রেকিং খবর সবার আগে আসে নিউজ এজেন্সি আর সরকারি সূত্র থেকে, তাই সেগুলো আগে রাখা হয়েছে।
+
+# ---- নিউজ এজেন্সি (সবচেয়ে দ্রুত) ----
+Reuters World | https://news.google.com/rss/search?q=when:1d+site:reuters.com/world&hl=en-US&gl=US&ceid=US:en
+AP Top Stories | https://flipboard.com/@associatedpress/top-stories-u7govdf1z.rss
+AP News | https://news.google.com/rss/search?q=when:1d+site:apnews.com&hl=en-US&gl=US&ceid=US:en
+
+# ---- সরকারি ও আন্তর্জাতিক সংস্থা ----
+US Government | https://news.google.com/rss/search?q=when:1d+(site:whitehouse.gov+OR+site:state.gov+OR+site:defense.gov)&hl=en-US&gl=US&ceid=US:en
+UN News | https://news.un.org/feed/subscribe/en/news/all/rss.xml
 
 # ---- মধ্যপ্রাচ্য ----
+Reuters Middle East | https://news.google.com/rss/search?q=when:1d+site:reuters.com/world/middle-east&hl=en-US&gl=US&ceid=US:en
 BBC Middle East | https://feeds.bbci.co.uk/news/world/middle_east/rss.xml
 Guardian Middle East | https://www.theguardian.com/world/middleeast/rss
 Al Jazeera | https://www.aljazeera.com/xml/rss/all.xml
 Google News: Middle East | https://news.google.com/rss/search?q=Iran OR Israel OR Gaza OR "Saudi Arabia" OR Syria OR Yemen OR Lebanon OR Iraq when:1d&hl=en-US&gl=US&ceid=US:en
-Google News: মধ্যপ্রাচ্য | https://news.google.com/rss/search?q=মধ্যপ্রাচ্য when:1d&hl=bn&gl=BD&ceid=BD:bn
 
 # ---- আমেরিকা ----
+Reuters US | https://news.google.com/rss/search?q=when:1d+site:reuters.com/world/us&hl=en-US&gl=US&ceid=US:en
 BBC US & Canada | https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml
-Guardian US | https://www.theguardian.com/us-news/rss
 NPR World | https://feeds.npr.org/1004/rss.xml
 Google News: US foreign policy | https://news.google.com/rss/search?q="White House" OR Pentagon OR "State Department" OR "US foreign policy" OR sanctions when:1d&hl=en-US&gl=US&ceid=US:en
-Google News: যুক্তরাষ্ট্র | https://news.google.com/rss/search?q=যুক্তরাষ্ট্র when:1d&hl=bn&gl=BD&ceid=BD:bn
 
 # ---- দক্ষিণ এশিয়া ----
+Reuters Asia | https://news.google.com/rss/search?q=when:1d+site:reuters.com/world/asia-pacific&hl=en-US&gl=US&ceid=US:en
+Reuters India | https://news.google.com/rss/search?q=when:1d+site:reuters.com/world/india&hl=en-US&gl=US&ceid=US:en
 BBC Asia | https://feeds.bbci.co.uk/news/world/asia/rss.xml
 The Diplomat (Asia) | https://thediplomat.com/feed/
 Google News: South Asia | https://news.google.com/rss/search?q=Bangladesh OR India OR Pakistan OR Afghanistan OR "Sri Lanka" OR Nepal OR Myanmar diplomacy when:1d&hl=en-US&gl=US&ceid=US:en
-Google News: ভূরাজনীতি | https://news.google.com/rss/search?q=ভূরাজনীতি when:1d&hl=bn&gl=BD&ceid=BD:bn
 
-# ---- বিশ্ব (বড় ঘটনার জন্য) ----
+# ---- বিশ্ব ----
 BBC World | https://feeds.bbci.co.uk/news/world/rss.xml
 DW World | https://rss.dw.com/rdf/rss-en-world
 France 24 | https://www.france24.com/en/rss
