@@ -1,0 +1,29 @@
+# খবরের সূত্রের তালিকা। প্রতি লাইনে:  নাম | RSS লিংক
+# নতুন সূত্র যোগ করতে একটা লাইন যোগ করুন; বাদ দিতে লাইনের শুরুতে # দিন।
+# মধ্যপ্রাচ্য, আমেরিকা আর দক্ষিণ এশিয়াকে বেশি গুরুত্ব দিয়ে সাজানো।
+
+# ---- মধ্যপ্রাচ্য ----
+BBC Middle East | https://feeds.bbci.co.uk/news/world/middle_east/rss.xml
+Guardian Middle East | https://www.theguardian.com/world/middleeast/rss
+Al Jazeera | https://www.aljazeera.com/xml/rss/all.xml
+Google News: Middle East | https://news.google.com/rss/search?q=Iran OR Israel OR Gaza OR "Saudi Arabia" OR Syria OR Yemen OR Lebanon OR Iraq when:1d&hl=en-US&gl=US&ceid=US:en
+Google News: মধ্যপ্রাচ্য | https://news.google.com/rss/search?q=মধ্যপ্রাচ্য when:1d&hl=bn&gl=BD&ceid=BD:bn
+
+# ---- আমেরিকা ----
+BBC US & Canada | https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml
+Guardian US | https://www.theguardian.com/us-news/rss
+NPR World | https://feeds.npr.org/1004/rss.xml
+Google News: US foreign policy | https://news.google.com/rss/search?q="White House" OR Pentagon OR "State Department" OR "US foreign policy" OR sanctions when:1d&hl=en-US&gl=US&ceid=US:en
+Google News: যুক্তরাষ্ট্র | https://news.google.com/rss/search?q=যুক্তরাষ্ট্র when:1d&hl=bn&gl=BD&ceid=BD:bn
+
+# ---- দক্ষিণ এশিয়া ----
+BBC Asia | https://feeds.bbci.co.uk/news/world/asia/rss.xml
+The Diplomat (Asia) | https://thediplomat.com/feed/
+Google News: South Asia | https://news.google.com/rss/search?q=Bangladesh OR India OR Pakistan OR Afghanistan OR "Sri Lanka" OR Nepal OR Myanmar diplomacy when:1d&hl=en-US&gl=US&ceid=US:en
+Google News: ভূরাজনীতি | https://news.google.com/rss/search?q=ভূরাজনীতি when:1d&hl=bn&gl=BD&ceid=BD:bn
+
+# ---- বিশ্ব (বড় ঘটনার জন্য) ----
+BBC World | https://feeds.bbci.co.uk/news/world/rss.xml
+DW World | https://rss.dw.com/rdf/rss-en-world
+France 24 | https://www.france24.com/en/rss
+Foreign Policy | https://foreignpolicy.com/feed/
